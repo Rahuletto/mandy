@@ -64,7 +64,7 @@ sha2 = "0.10"
 http = "1"
 bytes = "1"
 tauri-plugin-notification = "2"
-tauri-plugin-updater = "2.10.1"
+tauri-plugin-updater = "2.14.1"
 tauri-plugin-process = "2.3.1"
 
 # RUSTSEC-2024-0429: gtk3-rs pins glib 0.18.x; Tauri cannot jump to 0.20+ yet.
